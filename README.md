@@ -230,6 +230,7 @@
 | [3612-process-string-with-special-operations-i](https://github.com/GVK-Sindhu/leetcode/tree/main/3612-process-string-with-special-operations-i/) | Medium |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/GVK-Sindhu/leetcode/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/GVK-Sindhu/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/GVK-Sindhu/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -492,6 +493,7 @@
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/GVK-Sindhu/leetcode/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/GVK-Sindhu/leetcode/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/GVK-Sindhu/leetcode/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
+| [3894-traffic-signal-color](https://github.com/GVK-Sindhu/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -510,6 +512,7 @@
 | [2974-minimum-number-game](https://github.com/GVK-Sindhu/leetcode/tree/main/2974-minimum-number-game/) | Easy |
 | [3612-process-string-with-special-operations-i](https://github.com/GVK-Sindhu/leetcode/tree/main/3612-process-string-with-special-operations-i/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/GVK-Sindhu/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/GVK-Sindhu/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
